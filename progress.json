@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T18:24:15.102Z",
+  "generated_at": "2026-12-23T03:21:44.212Z",
   "items": {
     "math:9": {
       "kind": "math",
@@ -217,6 +217,19 @@
       "last_pushed_at": "2026-11-16T22:14:45.177Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:2079": {
+      "kind": "problem",
+      "id": "2079",
+      "title": "Trailing Zeros of n! Without Computing n!",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/2079",
+      "path": "problems/2079-trailing-zeros-of-n-without-computing-n",
+      "first_solved_at": "2026-12-23T03:21:42.832Z",
+      "last_pushed_at": "2026-12-23T03:21:42.832Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
