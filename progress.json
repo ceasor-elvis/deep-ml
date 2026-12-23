@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:37:41.070Z",
+  "generated_at": "2026-12-23T04:08:19.088Z",
   "items": {
     "math:9": {
       "kind": "math",
@@ -243,6 +243,19 @@
       "last_pushed_at": "2026-12-23T03:37:39.526Z",
       "language": "python",
       "lines": 14
+    },
+    "lab:9": {
+      "kind": "lab",
+      "id": "9",
+      "title": "Design Your Own Activation Function",
+      "difficulty": "easy",
+      "category": "Activation Functions",
+      "url": "https://www.deep-ml.com/labs/9",
+      "path": "labs/0009-design-your-own-activation-function",
+      "first_solved_at": "2026-12-23T04:08:17.511Z",
+      "last_pushed_at": "2026-12-23T04:08:17.511Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
